@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOTVS Construção e Projetos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.tailwindcss.com" rel="stylesheet">
+    <link href="dist/style.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="main_container">
+        <header class="header_totvs">
+            <img src="#" alt="">
+            <div class="btn_cliente">
+                <p>Clientes[00.0.0000]</p>
+                <img src="#" alt="">
+            </div>
+        </header>
+        <div class="compras_bar">
+            <h3>TOTVS | Compras</h3>
+            <p>TOTVS Construção e Projetos MSSQL Totvs_p1212310_rest</p>
+            <p>Administrador</p>
+            <p>09/10/2024</p>
+            <p>Teste / Matriz</p>
+            <img src="#" alt="">
+            <p>Sair</p>
+        </div>
+        <div class="clientes_include">
+            <p>Clientes - INCLUIR</p>
+            <button>Outras ações</button>
+            <button>Cancelar</button>
+            <button>Salvar</button>
+        </div>
+        <div class="pages">
+            <p>Cadastrais</p>
+            <p>Adm/fin.</p>
+            <p>Fiscais</p>
+            <p>Vendas</p>
+            <p>Outros</p>
+        </div>
+        <main class="main_content">
+            <!-- Primeira linha TODOS OBRIGATÓRIOS -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="codigo">Código:</label>
+                    <input type="text" name="codigo" id="codigo" required>
+                </div>
+                <div class="items">
+                    <label for="loja">Loja:</label>
+                    <input type="text" name="loja" id="loja" required>
+                </div>
+                <div class="items">
+                    <label for="nome">Nome</label>
+                    <input type="text" name="nome" id="nome" required>
+                </div>
+                <div class="items">
+                    <label for="fisica_jurid">Fisica/Jurid:</label>
+                    <input type="text" name="fisica_jurid" id="fisica_jurid" required>
+                </div>
+            </div>
+            <!-- Segunda linha  TODOS OBRIGATÓRIOS -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="endereco">Endereço:</label>
+                    <input type="text" name="endereco" id="endereco" required>
+                </div>
+                <div class="items">
+                    <label for="nome_fantasia">Nome Fantasia:</label>
+                    <input type="text" name="nome_fantasia" id="nome_fantasia" required>
+                </div>
+                <div class="items">
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" name="bairro" id="bairro" required>
+                </div>
+                <div class="items">
+                    <!-- SELECT -->
+                    <label for="tipo">Tipo:</label>
+                    <input type="text" name="tipo" id="tipo" required>
+                </div>
+            </div>
+            <!-- Terceira linha TODOS OBRIGATÓRIOS -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="estado">Estado:</label>
+                    <input type="text" name="estado" id="estado" required>
+                </div>
+                <div class="items">
+                    <label for="cd_municipio">Cd. Município</label>
+                    <input type="text" name="cd_municipio" id="cd_municipio" required>
+                </div>
+                <div class="items">
+                    <label for="cep">CEP:</label>
+                    <input type="text" name="cep" id="cep" required>
+                </div>
+                <div class="items">
+                    <label for="municipio">Município:</label>
+                    <input type="text" name="municipio" id="municipio" required>
+                </div>
+            </div>
+            <!-- Quarta linha DDD TELEFONE -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="regiao">Região:</label>
+                    <input type="text" name="regiao" id="regiao">
+                </div>
+                <div class="items">
+                    <label for="desc_regiao">Desc. Região:</label>
+                    <input type="text" name="desc_regiao" id="desc_regiao">
+                </div>
+                <div class="items">
+                    <label for="ddi">DDI:</label>
+                    <input type="text" name="ddi" id="ddi">
+                </div>
+                <div class="items">
+                    <label for="ddd">DDD:</label>
+                    <input type="text" name="ddd" id="ddd" required>
+                </div>
+                <div class="items">
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" name="telefone" id="telefone" required>
+                </div>
+            </div>
+            <!-- Quinta linha CNPJ/CPF -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="contato">Contato:</label>
+                    <input type="text" name="contato" id="contato">
+                </div>
+                <div class="items">
+                    <label for="cnpj_cpf">CNPJ/CPF:</label>
+                    <input type="text" name="cnpj_cpf" id="cnpj_cpf" required>
+                </div>
+                <div class="items">
+                    <label for="fax">Fax:</label>
+                    <input type="text" name="fax" id="fax">
+                </div>
+                <div class="items">
+                    <label for="telex">Telex:</label>
+                    <input type="text" name="telex" id="telex">
+                </div>
+                <div class="items">
+                    <label for="rg_ced_estr">RG/Ced. Estr.:</label>
+                    <input type="text" name="rg_ced_estr" id="rg_ced_estr">
+                </div>
+            </div>
+            <!-- Sexta linha PAIS DT.ABERT/NASC -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="ins_estado">Ins. Estado</label>
+                    <input type="text" name="ins_estado" id="ins_estado">
+                </div>
+                <div class="items">
+                    <label for="pais">País:</label>
+                    <input type="text" name="pais" id="pais" required>
+                </div>
+                <div class="items">
+                    <label for="ins_municipio">Ins. Municipio:</label>
+                    <input type="text" name="ins_municipio" id="ins_municipio">
+                </div>
+                <div class="items">
+                    <label for="descr_pais">Descr. País:</label>
+                    <input type="text" name="descr_pais" id="descr_pais">
+                </div>
+                <div class="items">
+                    <label for="dt_abert_nasc">Dt. Abert/Nasc.:</label>
+                    <input type="text" name="dt_abert_nasc" id="dt_abert_nasc" required>
+                </div>
+            </div>
+            <!-- Sétima linha EMAIL HOMEPAGE -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="email">E-mail:</label>
+                    <input type="text" name="email" id="email" required>
+                </div>
+                <div class="items">
+                    <label for="home_page">Home Page:</label>
+                    <input type="text" name="home_page" id="home_page" required>
+                </div>
+                <div class="items">
+                    <label for="cod_cbo">Cod. CBO:</label>
+                    <input type="text" name="cod_cbo" id="cod_cbo">
+                </div>
+            </div>
+            <!-- Oitava linha -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="cod_cnae">Cod. CNAE:</label>
+                    <input type="text" name="cod_cnae" id="cod_cnae">
+                </div>
+                <div class="items">
+                    <!-- PALAVRA RESERVADA MYSQL -->
+                    <label for="status">Status:</label>
+                    <input type="text" name="status" id="status">
+                </div>
+                <div class="items">
+                    <label for="ins_rural">Ins. Rural:</label>
+                    <input type="text" name="ins_rural" id="ins_rural">
+                </div>
+                <div class="items">
+                    <label for="complemento">Complemento:</label>
+                    <input type="text" name="complemento" id="complemento">
+                </div>
+            </div>
+            <!-- Nona linha -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="hr_cadastro">Hr. Cadastro:</label>
+                    <input type="text" name="hr_cadastro" id="hr_cadastro">
+                </div>
+                <div class="items">
+                    <label for="dt_cadastro">Dt. Cadastro:</label>
+                    <input type="text" name="dt_cadastro" id="dt_cadastro">
+                </div>
+                <div class="items">
+                    <label for="cli_primar">Cli. Primar.:</label>
+                    <input type="text" name="cli_primar" id="cli_primar">
+                </div>
+                <div class="items">
+                    <label for="loja_cli_pri">Loja Cli. Pri</label>
+                    <input type="text" name="loja_cli_pri" id="loja_cli_pri">
+                </div>
+            </div>
+            <!-- Décima linha -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="descricao">Descrição:</label>
+                    <input type="text" name="descricao" id="descricao">
+                </div>
+                <div class="items">
+                    <label for="membro">Membro:</label>
+                    <input type="text" name="membro" id="membro">
+                </div>
+                <div class="items">
+                    <label for="cod_terr">Cod. Terr.:</label>
+                    <input type="text" name="cod_terr" id="cod_terr">
+                </div>
+                <div class="items">
+                    <label for="tipo_membro">Tipo Membro:</label>
+                    <input type="text" name="tipo_membro" id="tipo_membro">
+                </div>
+            </div>
+            <!-- Décima Primeira linha -->
+            <div class="item_row">
+                <div class="items">
+                    <label for="nome_territ">Nome Territ.:</label>
+                    <input type="text" name="nome_territ" id="nome_territ">
+                </div>
+                <div class="items">
+                    <label for="desc_membro">Desc. Membro:</label>
+                    <input type="text" name="desc_membro" id="desc_membro">
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

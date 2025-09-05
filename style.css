@@ -1,0 +1,25 @@
+.main_container{
+
+}
+.header_totvs{
+    display: flex;
+}
+.compras_bar{
+    display: flex;
+    background-color: bisque;
+}
+.clientes_include{
+    display: flex;
+    background-color: blueviolet;
+}
+.pages{
+    display: flex;
+    background-color: cadetblue;
+}
+.item_row{
+    display: flex;
+    background-color: azure;
+}
+.items{
+ @apply bg-green-400;
+}
